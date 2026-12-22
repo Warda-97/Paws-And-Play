@@ -1,0 +1,642 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Paws & Play | Pet Care</title>
+
+    <link rel="stylesheet" href="Web.css">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+
+    <a href="Auth.html" class="logo">
+        <i class="fa-solid fa-paw"></i>
+        Paws & Play
+    </a>
+
+    <ul class="nav-links">
+        <li><a href="index.html" >Home</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="Team.html">Our Team</a></li>
+        <li><a href="Contact.html">Contact</a></li>
+    </ul>
+
+    <!-- <div class="nav-buttons">
+
+        <button id="themeBtn" class="theme-btn" title="Change Theme">
+            <i class="fa-regular fa-moon"></i>
+        </button>
+
+        <button class="primary-btn bookBtn">Book Now</button>
+
+    </div> -->
+    <div class="nav-buttons">
+
+    <!-- DARK MODE -->
+    <button id="themeBtn"
+            class="theme-btn"
+            type="button"
+            title="Change Theme">
+
+        <i class="fa-regular fa-moon"></i>
+
+    </button>
+
+    <!-- LOGIN / SIGNUP -->
+    <a href="auth.html" class="auth-nav-btn">
+        <i class="fa-regular fa-user"></i>
+        Login
+    </a>
+
+    <!-- BOOK NOW -->
+    <button class="primary-btn bookBtn">
+        Book Now
+    </button>
+
+</div>
+
+</nav>
+
+
+<!-- HERO SECTION -->
+<header id="home" class="hero">
+
+    <div class="hero-text">
+<h1>
+            Where Every Pet Gets
+            <span>Love & Care</span>
+        </h1>
+
+        <p>
+            Professional pet grooming, boarding and daycare services.
+            We treat your furry friends like family.
+        </p>
+
+        <div class="hero-buttons">
+
+            <button class="primary-btn bookBtn">
+                Book Appointment
+                <i class="fa-solid fa-arrow-right"></i>
+            </button>
+
+            <a href="#services" class="outline-btn">
+                Explore Services
+                <i class="fa-solid fa-paw"></i>
+            </a>
+
+        </div>
+
+        <div class="rating">
+
+            <div>
+                <h2>500+</h2>
+                <p>Happy Pets</p>
+            </div>
+
+            <div>
+                <h2>10+</h2>
+                <p>Expert Staff</p>
+            </div>
+
+            <div>
+                <h2>5.0</h2>
+                <p>Pet Reviews</p>
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <div class="hero-image">
+
+        <!-- <img
+        src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?w=900"
+        alt="Happy dog" > -->
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/042/237/974/small/ai-generated-golden-retriever-doggraphy-pet-animal-free-photo.jpg"  alt="Happy dog">
+
+    </div>
+
+</header>
+
+
+<!-- SERVICES SECTION -->
+<section id="services" class="section">
+
+    <div class="section-heading">
+
+        <span>WHAT WE OFFER</span>
+
+        <h2>Our Pet Care Services</h2>
+
+        <p>Everything your pet needs in one place.</p>
+
+    </div>
+
+
+    <div class="service-grid">
+
+
+        <!-- SERVICE 1 -->
+        <div class="service-card">
+
+            <img
+            src="https://images.unsplash.com/photo-1516734212186-a967f81ad0d7?w=600"
+            alt="Dog grooming">
+
+            <div class="card-content">
+
+                <h3>
+                    <i class="fa-solid fa-scissors"></i>
+                    Pet Grooming
+                </h3>
+
+                <p>
+                    Bathing, trimming and styling to keep your pet clean and healthy.
+                </p>
+
+                <button class="small-btn serviceBtn"
+                data-service="Pet Grooming">
+                    Book Service
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- SERVICE 2 -->
+        <div class="service-card">
+
+            <img
+            src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?w=600"
+            alt="Dogs playing">
+
+            <div class="card-content">
+
+                <h3>
+                    <i class="fa-solid fa-dog"></i>
+                    Pet Daycare
+                </h3>
+
+                <p>
+                    A safe and fun place where pets can play and make friends.
+                </p>
+
+                <button class="small-btn serviceBtn"
+                data-service="Pet Daycare">
+                    Book Service
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- SERVICE 3 -->
+        <div class="service-card">
+
+            <img
+            src="https://images.unsplash.com/photo-1517849845537-4d257902454a?w=600"
+            alt="Dog boarding">
+
+            <div class="card-content">
+
+                <h3>
+                    <i class="fa-solid fa-house"></i>
+                    Pet Boarding
+                </h3>
+
+                <p>
+                    Comfortable accommodation and loving care while you are away.
+                </p>
+
+                <button class="small-btn serviceBtn"
+                data-service="Pet Boarding">
+                    Book Service
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- SERVICE 4 -->
+        <div class="service-card">
+
+            <img
+            src="https://images.unsplash.com/photo-1552053831-71594a27632d?w=600"
+            alt="Pet training">
+
+            <div class="card-content">
+
+                <h3>
+                    <i class="fa-solid fa-graduation-cap"></i>
+                    Pet Training
+                </h3>
+
+                <p>
+                    Friendly training sessions to build good habits and behaviour.
+                </p>
+
+                <button class="small-btn serviceBtn"
+                data-service="Pet Training">
+                    Book Service
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- SERVICE 5 -->
+        <div class="service-card">
+
+            <img
+            src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=600"
+            alt="Cat care">
+
+            <div class="card-content">
+
+                <h3>
+                    <i class="fa-solid fa-cat"></i>
+                    Cat Care
+                </h3>
+
+                <p>
+                    Special care and attention for your lovely cats.
+                </p>
+
+                <button class="small-btn serviceBtn"
+                data-service="Cat Care">
+                    Book Service
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- SERVICE 6 -->
+        <div class="service-card">
+
+            <img
+            src="https://images.unsplash.com/photo-1587300003388-59208cc962cb?w=600"
+            alt="Pet health care">
+
+            <div class="card-content">
+
+                <h3>
+                    <i class="fa-solid fa-heart-pulse"></i>
+                    Pet Wellness
+                </h3>
+
+                <p>
+                    Basic wellness support to help your pets stay happy and active.
+                </p>
+
+                <button class="small-btn serviceBtn"
+                data-service="Pet Wellness">
+                    Book Service
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ABOUT SECTION -->
+<section id="about" class="about-section">
+
+    <div class="about-image">
+
+        <img
+        src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?w=900"
+        alt="Pets together">
+
+        <div class="experience">
+            <h2>10+</h2>
+            Years Experience
+        </div>
+
+    </div>
+
+
+    <div class="about-text">
+
+        <span>ABOUT PAWS & PLAY</span>
+
+        <h2>We Care For Your Pets Like Family</h2>
+
+        <p>
+            Our mission is to provide a safe, loving and comfortable
+            environment for every pet. Our team works hard to make
+            every visit a happy experience.
+        </p>
+
+
+        <div class="features">
+
+            <p>
+                <i class="fa-solid fa-circle-check"></i>
+                Experienced pet care professionals
+            </p>
+
+            <p>
+                <i class="fa-solid fa-circle-check"></i>
+                Clean and safe environment
+            </p>
+
+            <p>
+                <i class="fa-solid fa-circle-check"></i>
+                Friendly and loving staff
+            </p>
+
+            <p>
+                <i class="fa-solid fa-circle-check"></i>
+                Individual attention for every pet
+            </p>
+
+        </div>
+
+
+        <a href="Team.html" class="primary-btn link-btn">
+            Meet Our Team
+            <i class="fa-solid fa-arrow-right"></i>
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- TESTIMONIAL SECTION -->
+<section class="testimonial-section">
+
+    <div class="section-heading">
+
+        <span>HAPPY CUSTOMERS</span>
+
+        <h2>What Pet Parents Say</h2>
+
+    </div>
+
+
+    <div class="testimonial-grid">
+
+
+        <div class="testimonial">
+
+            <div class="stars">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+            </div>
+
+            <p>
+                "Amazing grooming service! My dog looks beautiful and happy."
+            </p>
+
+            <h4>Sarah M.</h4>
+
+            <small>Pet Parent</small>
+
+        </div>
+
+
+        <div class="testimonial">
+
+            <div class="stars">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+            </div>
+
+            <p>
+                "The staff is so caring. I feel comfortable leaving my pet here."
+            </p>
+
+            <h4>Ali R.</h4>
+
+            <small>Pet Parent</small>
+
+        </div>
+
+
+        <div class="testimonial">
+
+            <div class="stars">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+            </div>
+
+            <p>
+                "A wonderful place for pets. Highly recommended!"
+            </p>
+
+            <h4>Emma K.</h4>
+
+            <small>Pet Parent</small>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CALL TO ACTION SECTION -->
+<section class="cta-section">
+
+    <i class="fa-solid fa-paw cta-icon"></i>
+
+    <h2>Ready to Give Your Pet Some Love?</h2>
+
+    <p>
+        Book an appointment today and make your pet's day special.
+    </p>
+
+    <button class="white-btn bookBtn">
+        <i class="fa-regular fa-calendar-check"></i>
+        Book Appointment
+    </button>
+
+</section>
+
+
+<!-- FOOTER -->
+<footer id="contact">
+
+    <div class="footer-grid">
+
+
+        <div class="footer-brand">
+
+            <h2>
+                <i class="fa-solid fa-paw"></i>
+                Paws & Play
+            </h2>
+
+            <p>Your pet's happiness is our priority.</p>
+
+        </div>
+
+
+        <div>
+
+            <h3>Quick Links</h3>
+
+            <a href="Web.html">Home</a>
+            <a href="#services">Services</a>
+            <a href="#about">About</a>
+            <a href="Team.html">Our Team</a>
+            <a href="Contact.html">Contact</a>
+
+        </div>
+
+
+        <div>
+
+            <h3>Our Services</h3>
+
+            <a href="#services">Grooming</a>
+            <a href="#services">Daycare</a>
+            <a href="#services">Boarding</a>
+            <a href="#services">Training</a>
+
+        </div>
+
+
+        <div>
+
+            <h3>Contact Us</h3>
+
+            <p>
+                <i class="fa-solid fa-location-dot"></i>
+                Faisalabad, Pakistan
+            </p>
+
+            <p>
+                <i class="fa-solid fa-phone"></i>
+                +92 300 1234567
+            </p>
+
+            <p>
+                <i class="fa-solid fa-envelope"></i>
+                pawsandplay@example.com
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <p class="copyright">
+        © 2026 Paws & Play. All Rights Reserved.
+    </p>
+
+</footer>
+
+
+<!-- BOOKING MODAL -->
+<div class="modal" id="bookingModal">
+
+    <div class="modal-content">
+
+        <button class="close-btn" id="closeModal">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <h2>
+            <i class="fa-solid fa-calendar-check"></i>
+            Book an Appointment
+        </h2>
+
+        <p>Enter your details below.</p>
+
+
+        <form id="bookingForm">
+
+            <input
+            type="text"
+            id="customerName"
+            placeholder="Your Name"
+            required>
+
+            <input
+            type="email"
+            id="customerEmail"
+            placeholder="Your Email"
+            required>
+
+            <input
+            type="text"
+            id="petName"
+            placeholder="Pet Name"
+            required>
+
+
+            <select id="serviceSelect" required>
+
+                <option value="">Select a Service</option>
+
+                <option>Pet Grooming</option>
+                <option>Pet Daycare</option>
+                <option>Pet Boarding</option>
+                <option>Pet Training</option>
+                <option>Cat Care</option>
+                <option>Pet Wellness</option>
+
+            </select>
+
+
+            <input type="date" id="bookingDate" required>
+
+
+            <button type="submit" class="primary-btn">
+                Submit Booking
+                <i class="fa-solid fa-arrow-right"></i>
+            </button>
+
+        </form>
+
+
+        <p id="bookingMessage"></p>
+
+    </div>
+
+</div>
+
+
+<script src="main.js"></script>
+
+</body>
+</html>
